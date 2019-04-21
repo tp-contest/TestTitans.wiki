@@ -1,4 +1,3 @@
 Welcome to the TestTitans wiki!
 
-UMLFM
-[[Users/aam/TestTitansClass/UMLFM.png]]
+UML
