@@ -1,1 +1,2 @@
 image::https://github.com/tp-contest/TestTitans/blob/master/UMLCM.jpg[1]
+image::https://github.com/tp-contest/TestTitans/blob/master/UMLFM.png[2]
