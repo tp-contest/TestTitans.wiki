@@ -1,5 +1,1 @@
-image::Users/aam/TestTitansClass/UMLFM.png[11]image::file:///Users/aam/TestTitansClass/UMLFM.png[1]UML
-
-[[]]
-
-[[]]
+image::https://github.com/tp-contest/TestTitans/blob/master/UMLCM.jpg[1]
